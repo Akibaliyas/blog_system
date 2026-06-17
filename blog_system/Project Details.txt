@@ -1,0 +1,3 @@
+http://localhost/blog_system
+user name admin
+password admin123
